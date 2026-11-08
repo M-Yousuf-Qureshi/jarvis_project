@@ -1,0 +1,33 @@
+# ---- Voice ----
+pyttsx3
+SpeechRecognition
+PyAudio
+
+# ---- AI engine (Gemini on Vertex AI, used by modules/ai_engine.py) ----
+google-genai
+python-dotenv
+
+# ---- Web, WhatsApp, Wikipedia ----
+pywhatkit
+wikipedia
+requests
+beautifulsoup4
+
+# ---- Keyboard, mouse, windows and screenshots ----
+pyautogui
+PyGetWindow
+Pillow
+
+# ---- System information ----
+psutil
+
+# ---- Document summaries (PDF and Word) ----
+pypdf
+python-docx
+
+# ---- Windows speech support (pyttsx3 uses these; skipped automatically on other systems) ----
+comtypes; sys_platform == "win32"
+pywin32; sys_platform == "win32"
+
+# ---- Only needed to build the EXE ----
+pyinstaller>=6
